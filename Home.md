@@ -3,6 +3,6 @@ Welcome to the AART Developer project. Our goal is to integrate AART testing int
 Quick Links:
 * [Learn more about AART and M&I](AART-Background)
 * [Learn more about AART-Dev](AART-Dev)
-* [Are you ready to sign up?](AART-Dev-Access-Request)
+* [Ready to sign up?](AART-Dev-Access-Request)
 
 More detailed user documentation will be posted to this wiki as the project moves forward. 
