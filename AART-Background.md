@@ -79,6 +79,9 @@ Allows developers to do test-driven development, and to test functions and enhan
 
 Allows IIS vendors to validate that their base product meets M&I measures and tests.
 
+[Learn more about Product Validation](Product-Validation)
+
+
 ### How are measures developed and approved?
 
 All assessment and validation measures are created, vetted, and approved by the IIS community:
