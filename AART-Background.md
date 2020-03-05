@@ -87,7 +87,7 @@ All assessment and validation measures are created, vetted, and approved by the 
 
 Measures are organized into content areas. New content areas are introduced every year, and older content areas are continued to be measured. 
 
-![AART Dashboard View](https://raw.githubusercontent.com/immregistries/aart-dev/master/images/ContentArea.png)
+![Content Areas](https://raw.githubusercontent.com/immregistries/aart-dev/master/images/ContentArea.png)
 
 ### What if I have more questions?
 
