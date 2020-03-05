@@ -1,4 +1,4 @@
-To request setup of an IIS developer system, please email [info@immregistries.org](mailto:info@immregistries.org) with the following information:
+To request setup of an IIS developer system, please email the ART team or [info@immregistries.org](mailto:info@immregistries.org) with the following information:
 
 * Vendor or IIS Development Team Acronym: _ACME_
 * Vendor or IIS Development Team Name: _Advanced Care Medical Enterprise_
