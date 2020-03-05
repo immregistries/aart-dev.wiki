@@ -54,3 +54,48 @@ Most IIS show support for at least one content area:
 
 ![Transport is Improving](https://raw.githubusercontent.com/immregistries/aart-dev/master/images/Improving3.png)
 
+### How can I get access to my data?
+
+The AART Dashboard gives you access to all reports:
+
+![AART Dashboard View](https://raw.githubusercontent.com/immregistries/aart-dev/master/images/Dashboard.png)
+
+Click to drill down to:
+
+* Measure results and information
+* Test case outcomes – expected and actual
+* Historical perspectives
+* Results from your peers who have shared their data and information
+
+### What support do you have for IIS development teams?
+
+#### Developer Access
+
+Allows developers to do test-driven development, and to test functions and enhancements against M&I measures and tests as they build them.
+
+#### Product Validation
+
+Allows IIS vendors to validate that their base product meets M&I measures and tests.
+
+### How are measures developed and approved?
+
+All assessment and validation measures are created, vetted, and approved by the IIS community:
+
+* MACAW Prioritizes, Discusses and Develops Measures
+* Measures are Shared with IIS Community For Review and Input
+* Comments are Compiled, Measures Updated, MACAW Makes Recommendation to the AIRA Board for Approval
+
+Measures are organized into content areas. New content areas are introduced every year, and older content areas are continued to be measured. 
+
+![AART Dashboard View](https://raw.githubusercontent.com/immregistries/aart-dev/master/images/ContentArea.png)
+
+### What if I have more questions?
+
+AIRA provides Technical Assistance (TA) to IIS programs and IIS vendors. TA helps accelerate the "Improvement" part of Measurement & Improvement:
+
+* Educating on the functionality of AART
+* Clarifying and improving upon standards
+* Assisting with developing requirements and planning enhancements
+
+Please contact us at info@immregistries.org to request assistance. 
+
