@@ -4,7 +4,7 @@ The [American Immunization Registry Association](https://repository.immregistrie
 
 # Questions & Answers
 
-### Measurement and Improvement Initiative: What is it?
+> Measurement and Improvement Initiative: What is it?
 
 ![M&I Logo](https://raw.githubusercontent.com/immregistries/aart-dev/master/images/mi.png)
 
