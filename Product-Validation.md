@@ -5,3 +5,5 @@ There is a related initiative to provide third party measurement for IIS product
 * IIS can deploy a specific product for their jurisdiction and then request that AIRA execute assessment and validation measures independently to verify that the IIS meets specific measures. 
 
 This system will allow for repeated measurement and assurance that development work is meeting final requirements.
+
+Please contact the AIRA team info@immregistries.org or [register in AART](https://app.immregistries.org/aart/home) to join the Validation program.  
