@@ -17,6 +17,8 @@ Will allow software developers, software teams, quality engineers to run ad-hoc 
 
 There is a proposal for future functionality to allow software teams to include AART testing as part of an automated build and testing cycle. This would require AART to expose an API that could be used by an automated build system to schedule and then inspect the results of testing. If your software team would be interested in this type of functionality, please contact the AART team to give details on what type of functionality would be most useful to your project. 
 
+This phase would also likely require a local installation of AART and NIST tools, as this is expected to be an intense use of computing resources. AIRA and NIST are looking at the potential of using Docker. 
+
 ### AART-Dev Refresh Cycle
 
 AART software is updated and refreshed every month, at the beginning of the month. As part of this refresh cycle, each AART-Dev instance will be scrubbed and reset for testing. This will ensure that the software and setup stay in-sync with AART production and reflect the latest improvements for testing. 
