@@ -13,7 +13,7 @@ The roll out of the developer functionality will proceed in two phases. The firs
 
 Will allow software developers, software teams, quality engineers to run ad-hoc reports at any time needed. These same tests may be re-executed as often as needed. Each software team will be given a dedicated AART environment. 
 
-#### (Proposed) Phase 2: Support for Continuous Integration & Continuous Delivery (CI/CD) 
+#### Phase 2: (Proposed) Support for Continuous Integration & Continuous Delivery (CI/CD) 
 
 There is a proposal for future functionality to allow software teams to include AART testing as part of an automated build and testing cycle. This would require AART to expose an API that could be used by an automated build system to schedule and then inspect the results of testing. If your software team would be interested in this type of functionality, please contact the AART team to give details on what type of functionality would be most useful to your project. 
 
