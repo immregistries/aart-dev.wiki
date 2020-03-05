@@ -1,6 +1,6 @@
 IIS developers may continue request access to the [Primary AART System](https://app.immregistries.org/aart/home). This system will give you access to officially execute IIS product tests and access to other IIS reports where permission is granted to view. 
 
-To request setup of an IIS developer system, please email [info@immregistries.org](mailto:info@immregistries.org) with your request. Please include the following information:
+To request setup of an IIS developer system, please email [info@immregistries.org](mailto:info@immregistries.org) with the following information:
 
 * Vendor or IIS Development Team Acronym: _ACME_
 * Vendor or IIS Development Team Name: _Advanced Care Medical Enterprise_
