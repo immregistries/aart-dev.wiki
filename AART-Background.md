@@ -17,7 +17,7 @@ All testing is conducted by AIRA staff, in large part through:
 * Submitting test messages
 * Analyzing returned messages
 
-### Who is supporting this process?
+> Who is supporting this process?
 
 MACAW – [Measurement for Assessment & Certification Advisory Workgroup](https://www.immregistries.org/measurement-for-assessment-certification-advisory-workgroup)
 * Led by IIS/Imm Programs, Vendors
@@ -32,7 +32,7 @@ IIS and Immunization Programs
 
 IIS Vendors
 
-### How many IIS are connected?
+> How many IIS are connected?
 
 ![US Map of IIS Connected](https://raw.githubusercontent.com/immregistries/aart-dev/master/images/Connections.png)
 
@@ -40,7 +40,7 @@ IIS Vendors
 * Partners from ONC and HHS are publicly recognizing improvements in standardization across IIS.
 * We are seeing quantitative and documented progress in all areas of quarterly measurement.
 
-### How are IIS doing? 
+> How are IIS doing? 
 
 IIS are showing improvement:
 
@@ -54,7 +54,7 @@ Most IIS show support for at least one content area:
 
 ![Transport is Improving](https://raw.githubusercontent.com/immregistries/aart-dev/master/images/Improving3.png)
 
-### How can I get access to my data?
+> How can I get access to my data?
 
 The AART Dashboard gives you access to all reports:
 
@@ -67,7 +67,7 @@ Click to drill down to:
 * Historical perspectives
 * Results from your peers who have shared their data and information
 
-### What support do you have for IIS development teams?
+> What support do you have for IIS development teams?
 
 #### Developer Access
 
@@ -82,7 +82,7 @@ Allows IIS vendors to validate that their base product meets M&I measures and te
 [Learn more about Product Validation](Product-Validation)
 
 
-### How are measures developed and approved?
+> How are measures developed and approved?
 
 All assessment and validation measures are created, vetted, and approved by the IIS community:
 
@@ -99,7 +99,7 @@ Each of these content areas are further divided into content areas that are succ
 * Assessment: Formal measurement of the area as defined by MACAW. 
 * Validation: An analysis of the assessment results to create an overall validation determination that will be publicly messaged. 
 
-### How does AIRA conduct testing in AART?
+> How does AIRA conduct testing in AART?
 
 Every quarter the AIRA team is testing different aspects of the IIS functionality. In general this process goes as follows:
 
@@ -112,7 +112,7 @@ Every quarter the AIRA team is testing different aspects of the IIS functionalit
 5. AIRA staff release these reports for IIS to review. 
 6. The process is repeated, starting at step 2, during the next measurement cycle
 
-### Can IIS vendors join this testing process?
+> Can IIS vendors join this testing process?
 
 Since the inception of the measurement process some IIS vendors have participated informally. This is now being formalized as part of the IIS Product measurement program. Any IIS vendor or development team can join this program and be tested by the AIRA team. Here are the requirements and restrictions: 
 
@@ -121,7 +121,7 @@ Since the inception of the measurement process some IIS vendors have participate
 * Reports will be generated during regularly scheduled testing quarters.
 * IIS vendor can request report to be run again, but will be completed as time allows. 
 
-### What if I have more questions?
+> What if I have more questions?
 
 AIRA provides Technical Assistance (TA) to IIS programs and IIS vendors. TA helps accelerate the "Improvement" part of Measurement & Improvement:
 
