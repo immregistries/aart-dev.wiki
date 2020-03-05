@@ -89,6 +89,26 @@ Measures are organized into content areas. New content areas are introduced ever
 
 ![Content Areas](https://raw.githubusercontent.com/immregistries/aart-dev/master/images/ContentArea.png)
 
+Each of these content areas are further divided into content areas that are successively implementated:
+* Testing and Discovery: Allows for exploration of what can be tested and provides detail that later assessments may not cover. 
+* Assessment: Formal measurement of the area as defined by MACAW. 
+* Validation: An analysis of the assessment results to create an overall validation determination that will be publicly messaged. 
+
+### How does AIRA conduct testing in AART?
+
+Every quarter the AIRA team is testing different aspects of the IIS functionality. In general this process goes as follows:
+
+![Current Testing Process](https://raw.githubusercontent.com/immregistries/aart-dev/master/images/CurrentTestingProcess.png)
+
+1. AART is connected to IIS UAT/Test/Pre-production system.
+2. AIRA staff run test cases (e.g. sending VXU and QBP messages to test HL7)
+3. AART generates reports that summarize the results.
+4. AIRA staff review the reports to ensure they ran correctly. 
+5. AIRA staff release these reports for IIS to review. 
+6. The process is repeated, starting at step 2, during the next measurement cycle
+5. 
+
+
 ### What if I have more questions?
 
 AIRA provides Technical Assistance (TA) to IIS programs and IIS vendors. TA helps accelerate the "Improvement" part of Measurement & Improvement:
