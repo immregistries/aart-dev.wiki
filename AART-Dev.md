@@ -1,4 +1,4 @@
-Initially, AART was configured to connect directly to IIS pre-production systems and provide measurement of software that was either soon to be or already in production, and some access was allowed for IIS vendors who were interested.In 2019 MACAW proposed adding support for IIS vendors to have direct access to AART to allow for self-measurement so that IIS vendors could evaluate how ready software was for measurement.
+Initially, AART was configured to connect directly to IIS pre-production systems and provide measurement of software that was either soon to be or already in production, and some access was allowed for IIS vendors who were interested. In 2019 MACAW proposed adding support for IIS vendors to have direct access to AART to allow for self-measurement so that IIS vendors could evaluate how ready software was for measurement.
 
 In 2020, AIRA began the process of rolling out support for Developer access:
 * IIS vendors may request from AIRA a dedicated AART testing environment.
