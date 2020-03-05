@@ -106,8 +106,15 @@ Every quarter the AIRA team is testing different aspects of the IIS functionalit
 4. AIRA staff review the reports to ensure they ran correctly. 
 5. AIRA staff release these reports for IIS to review. 
 6. The process is repeated, starting at step 2, during the next measurement cycle
-5. 
 
+### Can IIS vendors join this testing process?
+
+Since the inception of the measurement process some IIS vendors have participated informally. This is now being formalized as part of the IIS Product measurement program. Any IIS vendor or development team can join this program and be tested by the AIRA team. Here are the requirements and restrictions: 
+
+* The IIS product to be tested must be publicly visible so that AART can connect to it and test. 
+* IIS vendor must give access credentials to IIS product.
+* Reports will be generated during regularly scheduled testing quarters.
+* IIS vendor can request report to be run again, but will be completed as time allows. 
 
 ### What if I have more questions?
 
