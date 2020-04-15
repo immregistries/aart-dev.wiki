@@ -10,8 +10,6 @@ Our goal is to integrate AART into your team's software development cycle.
 * [Learn about AART-Dev](AART-Dev)
 * [Ready to sign up?](AART-Dev-Access-Request)
 
-More detailed user documentation will be posted to this wiki as the project moves forward. 
-
 ## Authentication
 
 Login credentials for IIS Developer Team instances are copied quarterly from the primary AART system. The credentials are copied in with the quarterly database refresh cycle. This has several consequences:
