@@ -2,10 +2,10 @@ The Aggregate Analysis Reporting Tool (AART) is an application specifically deve
 
 [More information about AART...](https://www.immregistries.org/aggregate-analysis-reporting-tool)
 
+# IIS Development Teams
 
-Welcome to the AART Developer project. Our goal is to integrate AART testing into to the software development cycle. This wiki provides background information and documentation on how to participate in the project and use AART-Dev to test your system. 
+Our goal is to integrate AART into your team's software development cycle. 
 
-Quick Links:
 * [Understand the history of AART and M&I](AART-Background)
 * [Learn about AART-Dev](AART-Dev)
 * [Ready to sign up?](AART-Dev-Access-Request)
