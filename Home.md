@@ -7,7 +7,7 @@ Quick Links:
 
 More detailed user documentation will be posted to this wiki as the project moves forward. 
 
-##Authentication
+## Authentication
 
 Login credentials for IIS Developer Team instances are copied quarterly from the primary AART system. The credentials are copied in with the quarterly database refresh cycle. This has several consequences:
 * Users can use the same credentials from the primary AART system and they will work with the vendor specific application (if they are considered as part of that IIS Dev Team.)
