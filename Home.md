@@ -1,9 +1,3 @@
-The Aggregate Analysis Reporting Tool (AART) is an application specifically developed to visualize and compile results and information on community-driven measures and tests related to the Functional Standards. AART accomplishes this task by displaying test results for an IIS along with information and suggestions for improvements. It is developed and supported by AIRA and is hosted on secure servers maintained by AIRA. All IIS and vendor staff have access to AART.
-
-[More information about AART...](https://www.immregistries.org/aggregate-analysis-reporting-tool)
-
-# IIS Development Teams
-
 Our goal is to integrate AART into your team's software development cycle. 
 
 * [Understand the history of AART and M&I](AART-Background)
