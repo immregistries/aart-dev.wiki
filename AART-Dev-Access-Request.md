@@ -1,3 +1,3 @@
-To request setup of an IIS developer system, please email the ART team or [info@immregistries.org](mailto:info@immregistries.org). 
-
-If your team does not yet have access to AART, please your team members [register for AART access](https://app.immregistries.org/aart/home) now. 
+To request setup of an IIS developer system, please 
+* Email the AART admin team [info@immregistries.org](mailto:info@immregistries.org) and request a setup
+* Ask your team members to [register for AART access](https://app.immregistries.org/aart/home), if they have not already done so.  
